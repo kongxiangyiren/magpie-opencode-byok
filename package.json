@@ -1,0 +1,56 @@
+{
+  "name": "magpie-opencode-byok",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "OpenCode provider plugin: your OpenCode BYOK models in magpie",
+  "author": "空巷一人",
+  "license": "MIT",
+  "homepage": "https://github.com/kongxiangyiren/magpie-opencode-byok#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kongxiangyiren/magpie-opencode-byok.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kongxiangyiren/magpie-opencode-byok/issues"
+  },
+  "keywords": [
+    "opencode",
+    "magpie-plugin",
+    "provider",
+    "console",
+    "byok"
+  ],
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "release": "bumpp",
+    "prepublishOnly": "pnpm run build"
+  },
+  "magpie": {
+    "name": "OpenCode BYOK",
+    "icon": "https://opencode.ai/favicon.svg",
+    "summary": {
+      "en": "Your OpenCode BYOK models, in every agent.",
+      "zh": "把你 OpenCode BYOK 的模型接入每个 agent。"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "bumpp": "^12.3.0",
+    "tsdown": "^0.23.10",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  }
+}
