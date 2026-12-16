@@ -1,9 +1,6 @@
-import { defineConfig } from 'tsdown';
+import {defineConfig} from 'tsdown';
 
 export default defineConfig({
-  dts: {
-    generator: 'tsgo'
-  },
+  dts: true,
   exports: true
-  // ...config options
 });
