@@ -1,7 +1,7 @@
 {
   "name": "magpie-opencode-byok",
   "type": "module",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OpenCode provider plugin: your OpenCode BYOK models in magpie",
   "author": "空巷一人",
   "license": "MIT",
